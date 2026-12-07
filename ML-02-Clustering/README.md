@@ -5,7 +5,7 @@ EEG Clustering is a Python project that uses K-Means to group EEG signals based 
 
 ### Dataset and Experiment Setup
 
-| Setting | Recorded value |
+| Setting | Value |
 | --- | --- |
 | Dataset | [Bonn EEG Dataset (Kaggle)](https://www.kaggle.com/datasets/quands/eeg-dataset) |
 | Segments | 500 single-channel EEG segments, 100 per set |
@@ -93,7 +93,7 @@ clustering/
 
 Run the following PowerShell commands from the project root. Use **64-bit Python 3.10**.
 
-### 1. Set Up Python
+### 1. Set Up 
 
 ```powershell
 py -3.10 --version
@@ -115,7 +115,7 @@ Download the dataset from [Kaggle](https://www.kaggle.com/datasets/quands/eeg-da
 EEG-Dataset/F, EEG-Dataset/N, EEG-Dataset/O, EEG-Dataset/S, EEG-Dataset/Z
 ```
 
-### 4. Run the Project
+### 4. Run 
 
 ```powershell
 .\.venv\Scripts\python.exe k_cluster_run.py

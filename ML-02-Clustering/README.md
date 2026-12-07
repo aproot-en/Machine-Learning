@@ -131,13 +131,14 @@ K-Means groups EEG signals into three main brain states: healthy, interictal, an
 
 ## References
 
-**[1]** Andrzejak, R. G., Lehnertz, K., Mormann, F., Rieke, C., David, P., & Elger, C. E. (2001). Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state. *Physical Review E, 64*(6), 061907. https://doi.org/10.1103/PhysRevE.64.061907
+**[1]** Andrzejak, R. G., Lehnertz, K., Mormann, F., Rieke, C., David, P., & Elger, C. E. (2001). Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state. *Physical Review E, 64*(6), Art. no. 061907.
 
-**[2]** Kamakshi, K., & Rengaraj, A. (2024). Early detection of stress and anxiety based seizures in position data augmented EEG signal using hybrid deep learning algorithms. *IEEE Access, 12*, 35351–35365. https://doi.org/10.1109/ACCESS.2024.3365192
+**[2]** Kamakshi, K., & Rengaraj, A. (2024). Early detection of stress and anxiety based seizures in position data augmented EEG signal using hybrid deep learning algorithms. *IEEE Access, 12*, pp. 35351–35365. 
 
-**[3]** Priya Dharsini, T., Yengkhom, E., Maitra, T., Majumdar, S., & Mythili, A. (2026). A multi-stage comparative evaluation of classical machine learning, boosting models and unsupervised clustering for EEG-based seizure analysis. In *2026 Twelfth International Conference on Bio Signals, Images, and Instrumentation (ICBSII)* (pp. 1–6). IEEE. https://doi.org/10.1109/ICBSII69710.2026.11479219
+**[3]** Priya Dharsini, T., Yengkhom, E., Maitra, T., Majumdar, S., & Mythili, A. (2026). A multi-stage comparative evaluation of classical machine learning, boosting models and unsupervised clustering for EEG-based seizure analysis. In *2026 Twelfth International Conference on Bio Signals, Images, and Instrumentation (ICBSII)* , pp. 1–6. 
 
-**[4]** Mesforoosh-M., A., Binafar, Y., & Akbarzadeh-T., M.-R. (2026). Interpretable K-means-based TSK fuzzy classification of EEG signals for seizure detection. In *2026 34th International Conference on Electrical Engineering (ICEE)* (pp. 1374–1378). IEEE. https://doi.org/10.1109/ICEE70628.2026.11710494
+**[4]** Mesforoosh-M., A., Binafar, Y., & Akbarzadeh-T., M.-R. (2026). Interpretable K-means-based TSK fuzzy classification of EEG signals for seizure detection. In *2026 34th International Conference on Electrical Engineering (ICEE)*, pp. 1374–1378.
+
 ---
 
 ⭐ Research • Teaching • Innovation

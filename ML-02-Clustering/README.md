@@ -1,7 +1,7 @@
 
 # ML-02-Clustering
 
-EEG clustering is a Python project that groups electroencephalography (EEG) signals by brain state using **K-Means**. It loads raw EEG segments, filters them, extracts time and frequency features, clusters them without labels, evaluates the clusters against the true labels, fine-tunes the K-Means parameters, and saves every result as `.csv` before plotting it.
+EEG Clustering is a Python project that uses K-Means to group EEG signals based on brain activity. It includes data loading, signal filtering, feature extraction, clustering, performance evaluation, and parameter tuning. The results are saved as .csv files and displayed using graphs.
 
 ### Dataset and Experiment Setup
 
@@ -140,7 +140,7 @@ This runs all steps in order: `load_data` → `preprocess` → `k_mean` → `eva
 
 ## Summary
 
-K-Means finds three main brain states without labels: healthy (A + B, 183/200), interictal (C + D, 177/200) and seizure (E, 94/100). With k = 2 it separates seizure from non-seizure with 94.4% purity, so it is useful as a first step for finding abnormal EEG segments. It cannot separate A from B or C from D because their features are very similar. Fine-tuning shows that the scaler, k and n_init matter, while max_iter (≥ 100) and the algorithm do not change the result. Better features (for example, wavelet features) or supervised models would be needed to separate all five sets.
+K-Means groups EEG signals into three main brain states: healthy, interictal, and seizure. With k = 2, it separates seizure and non-seizure signals with 94.4% purity. However, similar EEG signals are difficult to separate. Better feature extraction and parameter tuning may improve the results.
 
 **Reference:** Andrzejak, R. G., Lehnertz, K., Mormann, F., Rieke, C., David, P., & Elger, C. E. (2001). Indications of nonlinear deterministic and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state. *Physical Review E, 64*(6), 061907. https://doi.org/10.1103/PhysRevE.64.061907
 

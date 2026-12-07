@@ -127,11 +127,11 @@ K-Means groups EEG signals into three main brain states: healthy, interictal, an
 
 ## References
 
-**[1]** Kamakshi, K., & Rengaraj, A. (2024). Early detection of stress and anxiety based seizures in position data augmented EEG signal using hybrid deep learning algorithms. *IEEE Access, 12*, pp. 35351–35365. 
+*[1]* Kamakshi, K., & Rengaraj, A. (2024). Early detection of stress and anxiety based seizures in position data augmented EEG signal using hybrid deep learning algorithms. *IEEE Access, 12*, pp. 35351–35365. 
 
-**[2]** Priya Dharsini, T., Yengkhom, E., Maitra, T., Majumdar, S., & Mythili, A. (2026). A multi-stage comparative evaluation of classical machine learning, boosting models and unsupervised clustering for EEG-based seizure analysis. In *2026 Twelfth International Conference on Bio Signals, Images, and Instrumentation (ICBSII)* , pp. 1–6. 
+*[2]* Priya Dharsini, T., Yengkhom, E., Maitra, T., Majumdar, S., & Mythili, A. (2026). A multi-stage comparative evaluation of classical machine learning, boosting models and unsupervised clustering for EEG-based seizure analysis. In *2026 Twelfth International Conference on Bio Signals, Images, and Instrumentation (ICBSII)* , pp. 1–6. 
 
-**[3]** Mesforoosh-M., A., Binafar, Y., & Akbarzadeh-T., M.-R. (2026). Interpretable K-means-based TSK fuzzy classification of EEG signals for seizure detection. In *2026 34th International Conference on Electrical Engineering (ICEE)*, pp. 1374–1378.
+*[3]* Mesforoosh-M., A., Binafar, Y., & Akbarzadeh-T., M.-R. (2026). Interpretable K-means-based TSK fuzzy classification of EEG signals for seizure detection. In *2026 34th International Conference on Electrical Engineering (ICEE)*, pp. 1374–1378.
 
 ---
 

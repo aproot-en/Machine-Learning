@@ -40,17 +40,21 @@ clustering/
 ### Clustering Performance
 
 | Model | Compared with | Silhouette | Davies-Bouldin | ARI | NMI | Purity |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
+|---|---|---:|---:|---:|---:|---:|
 | K-Means, k = 5 | Set A–E | 0.358 | 1.033 | 0.425 | 0.559 | 0.586 |
 | K-Means, k = 2 | Seizure vs non-seizure | **0.510** | **0.931** | **0.744** | **0.618** | **0.944** |
 
+**Summary:** K-Means with k = 2 achieves better performance, with 94.4% purity when separating seizure and non-seizure signals.
+
 | True label (k = 5) | Cluster 0 | Cluster 1 | Cluster 2 | Cluster 3 | Cluster 4 |
-| --- | ---: | ---: | ---: | ---: | ---: |
+|---|---:|---:|---:|---:|---:|
 | A – healthy, eyes open | **84** | 0 | 16 | 0 | 0 |
 | B – healthy, eyes closed | **99** | 0 | 1 | 0 | 0 |
 | C – interictal | 7 | 0 | **92** | 0 | 1 |
 | D – interictal | 4 | 0 | **85** | 8 | 3 |
 | E – seizure | 1 | **34** | 3 | 2 | **60** |
+
+**Summary:** K-Means mainly groups EEG signals by three brain states: healthy (A and B), interictal (C and D), and seizure (E). However, it cannot clearly separate all five EEG sets.
 
 <table>
   <tr>

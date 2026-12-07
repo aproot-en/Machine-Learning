@@ -70,15 +70,15 @@ clustering/
 ### Fine-Tuning K-Means Parameters
 
 | Parameter | Values tested | Effect on result |
-| --- | --- | --- |
-| `scaler` | standard, minmax, robust | **Largest effect.** `robust` gives the highest silhouette (0.657 at k = 3) but puts A, B and C in one cluster (ARI 0.08). `standard` matches the labels best. |
-| `n_clusters` | 2, 3, 4, 5, 6 | k = 2 is best for seizure detection (ARI 0.73–0.75). k = 4–5 is best for the five sets. |
-| `n_init` | 1, 10, 20 | **Important.** Inertia std over 10 seeds: ~100–117 (n_init = 1) → 0–0.6 (n_init = 20). |
-| `init` | k-means++, random | `k-means++` converges in fewer iterations (11–17 vs 21–29). Final result is the same when n_init ≥ 10. |
-| `max_iter` | 10, 100, 300 | 10 is too small (83% of runs stopped before converging). 100 and 300 give identical results. |
-| `algorithm` | lloyd, elkan | Identical clusters in all 270 pairs. |
+|---|---|---|
+| `scaler` | standard, minmax, robust | Standard gives the best match with the true labels. |
+| `n_clusters` | 2, 3, 4, 5, 6 | k = 2 is best for seizure detection. k = 4–5 is best for grouping the five EEG sets. |
+| `n_init` | 1, 10, 20 | Higher values provide more stable results. |
+| `init` | k-means++, random | k-means++ converges faster. |
+| `max_iter` | 10, 100, 300 | 100 iterations are enough for convergence in this experiment. |
+| `algorithm` | lloyd, elkan | Both algorithms give the same results. |
 
-The best k = 5 setting selected by silhouette (`init=random, n_init=20, max_iter=300`) gives **the same clusters as the base model**, so the remaining error comes from the features, not from the K-Means parameters.
+**Conclusion:** Fine-tuning gives the same clustering results as the base model. Improving feature extraction may be more effective than further tuning K-Means parameters.
 
 <table>
   <tr>
@@ -135,8 +135,6 @@ EEG-Dataset/F, EEG-Dataset/N, EEG-Dataset/O, EEG-Dataset/S, EEG-Dataset/Z
 ```powershell
 .\.venv\Scripts\python.exe k_cluster_run.py
 ```
-
-This runs all steps in order: `load_data` → `preprocess` → `k_mean` → `evaluation` → `tune_kmean` → `plot_result`. Each script can also be run alone in the same order. The `.csv` results are saved in `results/` and the figures in `figures/`. `results/eeg_raw.csv` (about 12 MB) is not in the repository because `load_data.py` creates it again.
 
 ## Summary
 

@@ -11,8 +11,8 @@ The course follows the official course description while extending the content w
 ## Course Contents
 
 - ML-01: Introduction
-- ML-02: Data Preprocessing
-- ML-03: Regression & Classification
+- ML-02: Clustering
+- ML-03: Classification
 - ML-04: K-Nearest Neighbor
 - ML-05: Support Vector Machine
 - ML-06: Neural Network

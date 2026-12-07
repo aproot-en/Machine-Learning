@@ -50,12 +50,10 @@ clustering/
   <tr>
     <td align="center" width="33%"><img src="figures/3_elbow.png" alt="Elbow method and silhouette score"></td>
     <td align="center" width="33%"><img src="figures/4_cluster_pca_k5.png" alt="PCA plot of true labels and K-Means clusters"></td>
-    <td align="center" width="33%"><img src="figures/6_crosstab_k5.png" alt="True label vs cluster for k = 5"></td>
   </tr>
   <tr>
     <td align="center"><b>Elbow and silhouette</b><br/>Silhouette is highest at k = 2 (0.51), so the data has two natural groups: seizure and non-seizure.</td>
     <td align="center"><b>PCA: true label vs K-Means (k = 5)</b><br/>The healthy, interictal and seizure groups separate clearly. A/B and C/D overlap.</td>
-    <td align="center"><b>True label vs cluster (k = 5)</b><br/>Cluster 0 = healthy, cluster 2 = interictal, clusters 1 + 4 = seizure.</td>
   </tr>
 </table>
 

@@ -66,7 +66,6 @@ clustering/
 </table>
 
 ---
-
 ### Fine-Tuning K-Means Parameters
 
 | Parameter | Values tested | Effect on result |

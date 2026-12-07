@@ -19,27 +19,6 @@ EEG clustering is a Python project that groups electroencephalography (EEG) sign
 | Choosing k | Elbow method (inertia) + silhouette score, k = 2–10 |
 | Visualization | PCA to 2D (PC1 + PC2 explain 70.0% of the variance) |
 
-### Workflow
-
-```mermaid
-flowchart TD
-    A[EEG-Dataset<br/>500 txt files, 5 sets] --> B[load_data.py<br/>read all files]
-    B --> B1[(results/eeg_raw.csv)]
-    B1 --> C[preprocess.py<br/>low-pass filter 40 Hz<br/>+ feature extraction]
-    C --> C1[(results/eeg_features.csv)]
-    C1 --> D[k_mean.py<br/>StandardScaler, elbow,<br/>K-Means k=5 and k=2, PCA]
-    D --> D1[(results/cluster_result.csv<br/>elbow_result.csv)]
-    D1 --> E[evaluation.py<br/>Silhouette, DBI, CH,<br/>ARI, NMI, Purity]
-    E --> E1[(results/evaluation.csv<br/>crosstab_k5.csv, crosstab_k2.csv)]
-    C1 --> F[tune_kmean.py<br/>540-setting grid search<br/>+ 10-seed stability test]
-    F --> F1[(results/tuning_*.csv)]
-    E1 --> G[plot_result.py<br/>read csv and plot]
-    F1 --> G
-    G --> H[figures/*.png]
-```
-
-K-Means picks `k` centers, assigns each segment to the nearest center, moves each center to the mean of its segments, and repeats until the centers stop moving. It minimizes inertia, the sum of squared distances to the centers. Labels are not used in training, only in evaluation.
-
 ## Project Structure
 
 ```text

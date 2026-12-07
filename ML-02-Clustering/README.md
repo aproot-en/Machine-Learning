@@ -23,7 +23,7 @@ EEG Clustering is a Python project that uses K-Means to group EEG signals based 
 
 ```text
 clustering/
-├── k_cluster_run.py      # Runs the whole project (all steps in order)
+├── k_cluster_run.py      # Runs the whole project.
 ├── load_data.py          # Step 1: txt files -> results/eeg_raw.csv
 ├── preprocess.py         # Step 2: filter + features -> results/eeg_features.csv
 ├── k_mean.py             # Step 3: elbow + K-Means + PCA -> results/cluster_result.csv

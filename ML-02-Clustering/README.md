@@ -75,12 +75,10 @@ clustering/
   <tr>
     <td align="center" width="33%"><img src="figures/9_tuning_scaler_k.png" alt="Effect of scaler and k"></td>
     <td align="center" width="33%"><img src="figures/11_tuning_stability.png" alt="Stability over 10 random seeds"></td>
-    <td align="center" width="33%"><img src="figures/12_crosstab_tuned.png" alt="True label vs cluster for the tuned model"></td>
   </tr>
   <tr>
     <td align="center"><b>Scaler and k</b><br/>A high silhouette (robust) does not always mean clusters that match the labels.</td>
     <td align="center"><b>Stability over 10 seeds</b><br/>n_init = 1 depends on luck. n_init ≥ 10 gives almost the same result for every seed.</td>
-    <td align="center"><b>Tuned model (k = 5)</b><br/>Same groups as the base model, only the cluster numbers change.</td>
   </tr>
 </table>
 

@@ -11,7 +11,7 @@ EEG Clustering is a Python project that uses K-Means to group EEG signals based 
 | Segments | 500 single-channel EEG segments, 100 per set |
 | Segment length | 23.6 s, 4,097 points, sampled at 173.61 Hz |
 | Sets (folder) | A (Z) healthy, eyes open · B (O) healthy, eyes closed · C (N) interictal, epileptogenic zone · D (F) interictal, opposite hemisphere · E (S) ictal (seizure) |
-| Preprocessing | Butterworth low-pass filter 40 Hz (order 4, filtfilt) |
+| Preprocessing | Butterworth low-pass filter 40 Hz |
 | Features | 18 features: std, min, max, range, skewness, kurtosis, line length, zero crossing + log and relative band power (delta, theta, alpha, beta, gamma, Welch PSD) |
 | Scaling | StandardScaler (mean 0, std 1) |
 | Algorithm | K-Means, n_init=10, random_state=42 |
@@ -27,7 +27,7 @@ clustering/
 ├── load_data.py          # Step 1: txt files -> results/eeg_raw.csv
 ├── preprocess.py         # Step 2: filter + features -> results/eeg_features.csv
 ├── k_mean.py             # Step 3: elbow + K-Means + PCA -> results/cluster_result.csv
-├── evaluation.py         # Step 4: metrics -> results/evaluation.csv, crosstab
+├── evaluation.py         # Step 4: metrics -> results/evaluation.csv
 ├── tune_kmean.py         # Step 5: fine-tune K-Means parameters -> results/tuning_*.csv
 ├── plot_result.py        # Step 6: read csv -> figures/*.png
 ├── requirements.txt      # Python packages

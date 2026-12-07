@@ -14,7 +14,7 @@ EEG Clustering is a Python project that uses K-Means to group EEG signals based 
 | Preprocessing | Butterworth low-pass filter 40 Hz (order 4, `filtfilt`) |
 | Features | 18 features: std, min, max, range, skewness, kurtosis, line length, zero crossing + log and relative band power (delta, theta, alpha, beta, gamma, Welch PSD) |
 | Scaling | StandardScaler (mean 0, std 1) |
-| Algorithm | K-Means, `k-means++`, `n_init=10`, `random_state=42` |
+| Algorithm | K-Means, n_init=10, random_state=42 |
 | Models | k = 5 (Set A–E) and k = 2 (seizure vs non-seizure) |
 | Choosing k | Elbow method (inertia) + silhouette score, k = 2–10 |
 | Visualization | PCA to 2D (PC1 + PC2 explain 70.0% of the variance) |

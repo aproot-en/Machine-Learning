@@ -1,0 +1,8 @@
+,dtype,count,missing,missing_%,mean,std,min,max
+Global_active_power,float64,2049280,25979,1.252,1.0916,1.0573,0.076,11.122
+Global_reactive_power,float64,2049280,25979,1.252,0.1237,0.1127,0.0,1.39
+Voltage,float64,2049280,25979,1.252,240.8399,3.24,223.2,254.15
+Global_intensity,float64,2049280,25979,1.252,4.6278,4.4444,0.2,48.4
+Sub_metering_1,float64,2049280,25979,1.252,1.1219,6.153,0.0,88.0
+Sub_metering_2,float64,2049280,25979,1.252,1.2985,5.822,0.0,80.0
+Sub_metering_3,float64,2049280,25979,1.252,6.4584,8.4372,0.0,31.0

@@ -1,0 +1,4 @@
+class,min_kW,max_kW
+Low,0.124,0.406
+Medium,0.406,1.385
+High,1.385,6.561

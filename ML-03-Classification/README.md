@@ -150,13 +150,11 @@ The Decision Tree classifies the hourly power usage into Low, Medium and High wi
 
 ## References
 
-[1] Zakariazadeh, A. (2022). Smart meter data classification using optimized random forest algorithm. *ISA Transactions, 126*, pp. 361–369. https://doi.org/10.1016/j.isatra.2021.07.051
+[1] Zakariazadeh, A. (2022). Smart meter data classification using optimized random forest algorithm. *ISA Transactions, 126*, pp. 361–369. 
 
-[2] ELhadad, R., Tan, Y.-F., & Tan, W.-N. (2022). Anomaly prediction in electricity consumption using a combination of machine learning techniques. *International Journal of Technology, 13*(6), pp. 1317–1325. https://doi.org/10.14716/ijtech.v13i6.5931
+[2] ELhadad, R., Tan, Y.-F., & Tan, W.-N. (2022). Anomaly prediction in electricity consumption using a combination of machine learning techniques. *International Journal of Technology, 13*(6), pp. 1317–1325.
 
-[3] Ismail, L., Materwala, H., & Dankar, F. K. (2024). Machine learning data-driven residential load multi-level forecasting with univariate and multivariate time series models toward sustainable smart homes. *IEEE Access, 12*, pp. 55632–55668. https://doi.org/10.1109/ACCESS.2024.3383958
-
-[4] Béraud, P., Rioux, M., Babany, M., de La Chevasnerie, P., Theis, D., Teodori, G., Pinguet, C., Rigaud, R., & Leclerc, F. (2024). An explainable machine learning approach for energy forecasting at the household level. *arXiv preprint* arXiv:2410.14416. https://doi.org/10.48550/arXiv.2410.14416
+[3] Ismail, L., Materwala, H., & Dankar, F. K. (2024). Machine learning data-driven residential load multi-level forecasting with univariate and multivariate time series models toward sustainable smart homes. *IEEE Access, 12*, pp. 55632–55668.
 
 ---
 

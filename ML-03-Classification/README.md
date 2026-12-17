@@ -8,7 +8,7 @@ Household Power Classification is a Python project that uses a Decision Tree to 
 
 | Setting | Value |
 | --- | --- |
-| Dataset | [Individual Household Electric Power Consumption (UCI)] (https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set) |
+| Dataset | [Household Electric Power Consumption (UCI)] (https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set) |
 | Raw data | 2,075,259 rows, one house in France, measured every 1 minute (Dec 2006 – Nov 2010) |
 | Missing values | 25,979 rows (1.25%) marked as `?` → removed |
 | Preprocessing | Resample 1-minute data to hourly average → 34,168 rows |

@@ -1,0 +1,37 @@
+experiment,split,class,count
+binary_median,train,Low,10245
+binary_median,train,High,10245
+binary_median,validation,Low,3537
+binary_median,validation,High,3293
+binary_median,test,Low,3523
+binary_median,test,High,3308
+three_quantiles,train,Low,6830
+three_quantiles,train,Medium,6830
+three_quantiles,train,High,6830
+three_quantiles,validation,Low,2179
+three_quantiles,validation,Medium,2516
+three_quantiles,validation,High,2135
+three_quantiles,test,Low,1933
+three_quantiles,test,Medium,2834
+three_quantiles,test,High,2064
+four_quantiles,train,Very Low,5123
+four_quantiles,train,Low,5122
+four_quantiles,train,High,5122
+four_quantiles,train,Very High,5123
+four_quantiles,validation,Very Low,1120
+four_quantiles,validation,Low,2417
+four_quantiles,validation,High,1859
+four_quantiles,validation,Very High,1434
+four_quantiles,test,Very Low,872
+four_quantiles,test,Low,2651
+four_quantiles,test,High,2010
+four_quantiles,test,Very High,1298
+three_fixed,train,Low,11208
+three_fixed,train,Medium,5759
+three_fixed,train,High,3523
+three_fixed,validation,Low,3909
+three_fixed,validation,Medium,2035
+three_fixed,validation,High,886
+three_fixed,test,Low,3952
+three_fixed,test,Medium,2149
+three_fixed,test,High,730

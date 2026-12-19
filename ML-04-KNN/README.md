@@ -24,33 +24,6 @@ Household Power Classification is a Python project that uses K-Nearest Neighbors
 
 The dataset has no behavior labels. This project creates usage-level labels to study patterns within one household. It classifies an observed hour rather than forecasting a future hour. The labels do not identify residents or prove which appliances are running.
 
-### Input Columns
-
-| Column | Description and unit | Use |
-| --- | --- | --- |
-| Date | Calendar date, DD/MM/YYYY | Timestamp and weekday |
-| Time | Clock time, HH:MM:SS | Timestamp and hour |
-| Global_active_power | Mean active power, kW | Label creation only |
-| Global_reactive_power | Mean reactive power; UCI reports kW | Model input |
-| Voltage | Mean voltage, V | Model input |
-| Global_intensity | Mean current, A | Excluded from inputs |
-| Sub_metering_1 | Kitchen active energy, Wh per minute | Model input |
-| Sub_metering_2 | Laundry-room active energy, Wh per minute | Model input |
-| Sub_metering_3 | Water-heater and air-conditioner active energy, Wh per minute | Model input |
-
-The program averages numeric measurements within each hour. Sub-meter features therefore represent average Wh per observed minute, not total hourly energy. Active power remains an hourly mean in kW. Cyclic time features keep neighboring times, such as 23:00 and 00:00, close together.
-
-### Label Definitions
-
-| Experiment | Classes | Boundaries in kW |
-| --- | --- | --- |
-| `binary_median` | Low, High | 0.823483 |
-| `three_quantiles` | Low, Medium, High | 0.391644, 1.405422 |
-| `four_quantiles` | Very Low, Low, High, Very High | 0.320608, 0.823483, 1.649317 |
-| `three_fixed` | Low, Medium, High | 1.000000, 2.000000 |
-
-Quantile boundaries are calculated from training active power and reused unchanged on validation and test data. A value equal to a boundary enters the higher class. The fixed scheme means Low < 1 kW, Medium from 1 to < 2 kW, and High >= 2 kW. These fixed cuts are classroom choices, not official efficiency standards. Exact values are in [label_thresholds.csv](_evaluation/label_thresholds.csv).
-
 ## Project Structure
 
 ```text

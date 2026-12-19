@@ -98,7 +98,6 @@ The three-quantile model reaches 71.54% accuracy with K = 11. Medium is its hard
 <table>
   <tr>
     <td align="center" width="50%"><img src="_plot_result/confusion_matrices.png" alt="Test confusion matrices for all four KNN experiments"></td>
-    <td align="center" width="50%"><img src="_plot_result/class_distribution.png" alt="Class proportions in training, validation and test data"></td>
   </tr>
   <tr>
     <td align="center"><b>Test confusion matrices (%)</b><br/>Each actual-class row is normalized to 100%. Colors use a shared 0-100% range. The three-quantile task has many Medium-to-Low errors.</td>

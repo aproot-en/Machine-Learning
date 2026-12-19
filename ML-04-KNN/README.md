@@ -155,8 +155,6 @@ The table reports validation macro F1 on a 0-1 scale; the K comparison graph sho
 
 ## Installation on Windows
 
-Run these PowerShell commands from `D:\Code_ML\ML-04-KNN`. The recorded experiment used Python 3.10.20 and the package versions in `requirements.txt`.
-
 ### 1. Set Up
 
 ```powershell

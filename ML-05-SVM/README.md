@@ -78,26 +78,6 @@ The table reports validation macro F1 for all 9 candidates; bold marks the selec
 
 Across candidates, validation macro F1 varies by 2.9, 7.3, 9.0, 14.6 percentage points (binary median, three quantiles, four quantiles, three fixed). Some selected values lie at the edge of the tested range: C = 10 (binary_median); C = 10 (three_quantiles); C = 10 (four_quantiles); C = 10 (three_fixed). A wider search could find a better value, so these are not proven optimal.
 
-### Learning Curves
-
-SVM is not trained epoch by epoch, so its learning curve varies the training-set size instead of the number of epochs. A large gap between training and validation F1 indicates variance (overfitting); two curves that are both low and close indicate bias. Values are in [learning_curve.csv](_evaluation/learning_curve.csv).
-
-| Experiment | Validation F1 at 10% | Validation F1 at 100% | Train-validation gap at 10% | Gap at 100% |
-| --- | ---: | ---: | ---: | ---: |
-| binary_median | 0.9179 | 0.9256 | +0.0034 | -0.0157 |
-| three_quantiles | 0.7466 | 0.7770 | +0.0446 | -0.0128 |
-| four_quantiles | 0.6373 | 0.6756 | +0.0996 | +0.0229 |
-| three_fixed | 0.7686 | 0.8022 | +0.0822 | +0.0099 |
-With more training hours, validation macro F1 rises in every experiment. At full size the training-validation gap is at most 0.0229 in absolute value, so the selected SVMs are not strongly overfitting. The gap shrinks from 10% to 100% in three_quantiles, four_quantiles, three_fixed. From 50% to 100% of the training data, validation macro F1 improves by at most 1.2 percentage points, so more data of the same kind is likely to add only small gains. A negative gap means the validation period was slightly easier to classify than the training rows.
-
-![C and gamma grid](_plot_result/c_gamma_heatmap.png)
-
-**C and gamma grid.** Validation macro F1 (%) for every C and gamma pair in each experiment.
-
-![Learning curve (training size)](_plot_result/learning_curves.png)
-
-**Learning curve (training size).** SVM has no epochs, so the learning curve shows macro F1 as the number of training hours grows, using the selected C and gamma.
-
 ## Workflow
 
 The workflow is also available as a [PNG image](_plot_result/workflow.png).

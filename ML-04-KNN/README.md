@@ -150,8 +150,6 @@ Download [Household Electric Power Consumption from Kaggle](https://www.kaggle.c
 _data/household_power_consumption.txt
 ```
 
-The program reads this TXT directly and does not download it automatically. The local file is 132,960,755 bytes (about 126.8 MiB). It is excluded by `.gitignore` because [GitHub blocks regular Git files larger than 100 MiB](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github). Dataset attribution is in [_data/README.md](_data/README.md).
-
 ### 4. Run
 
 ```powershell

@@ -195,11 +195,7 @@ The entry point prepares data, runs all four experiments and writes all results.
 
 ## Summary
 
-KNN classifies observed hourly usage into three quantile-based levels with 71.54% accuracy and macro F1 = 0.7210. High has the strongest F1 (0.8511), while Medium is hardest (0.6061). Additional binary, four-class and fixed-cut experiments show how boundaries affect class balance and classification difficulty. Every selected KNN improves over its own majority baseline.
-
-The fixed-cut task reaches 85.17% accuracy, but Low accounts for 57.85% of its test hours, so macro F1 = 0.7927 gives useful additional context. Different label tasks should not be ranked by accuracy alone. No feature-importance experiment was performed, so these results do not establish which input is most useful.
-
-The chronological split tests classification in a later period of the same household, not future-hour forecasting or generalization to other homes. Neighboring hours may remain correlated; missing periods can bias the sample. Independent behavior labels, additional households, multiple time-based validation windows and a wider K search would support stronger conclusions. If active power is already available, applying the label rule directly gives the category; KNN here demonstrates learning that category from related measurements.
+KNN classifies hourly electricity usage into three quantile-based levels with 71.54% accuracy and a macro F1-score of 0.7210, with High achieving the highest F1-score (0.8511) and Medium the lowest (0.6061). Additional binary, four-class, and fixed-cut experiments demonstrate how class boundaries affect classification performance, with all selected KNN models outperforming their respective majority baselines. Although the fixed-cut task achieves 85.17% accuracy, its macro F1-score of 0.7927 provides a more balanced assessment given the unequal class distribution. The chronological split evaluates classification over a later period within the same household rather than future-hour forecasting or generalization to other households. Temporal correlation, missing observations, and the absence of feature-importance analysis limit broader conclusions. Additional households, independent behavior labels, multiple temporal validation windows, and a wider K search could strengthen the evaluation. When active power is directly available, the label rule determines the usage category; KNN instead demonstrates its ability to learn this category from related measurements.
 
 ## References
 

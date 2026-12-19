@@ -125,43 +125,6 @@ The table reports validation macro F1 on a 0-1 scale; the K comparison graph sho
   </tr>
 </table>
 
-## Workflow
-
-1. Read minute data and convert missing markers to missing values.
-2. Parse timestamps, sort records and check duplicates. The supplied file has no invalid or duplicate timestamps.
-3. Calculate hourly means and remove hours with fewer than 45 valid active-power measurements. No interpolation is used.
-4. Split retained hours chronologically, then calculate the training label boundaries.
-5. Fit the median imputer, scaler and candidate KNN models on training data only.
-6. Choose K using validation macro F1 within each label experiment.
-7. Evaluate the selected model and baseline on the test period. Models are not refitted on validation data.
-8. Save CSV results, predictions and PNG graphs.
-
-```mermaid
-flowchart TD
-    A[Read minute data] --> B[Parse dates and check missing values and duplicates]
-    B --> C[Hourly means: at least 45 valid power minutes]
-    C --> D[Chronological train / validation / test split]
-    D --> E[Create four label schemes using training or fixed cuts]
-    E --> F[Fit training median imputer and scaler]
-    F --> G[Train KNN for a candidate K]
-    G --> H[Measure validation macro F1]
-    H --> I{More K values?}
-    I -->|Yes| G
-    I -->|No| J[Select best K for each label scheme]
-    J --> K[Evaluate selected KNN and baseline on test data]
-    K --> L[Export CSV tables, predictions and graphs]
-```
-
-The workflow is also available as a [PNG image](_plot_result/workflow.png).
-
-| Split | Hours | First timestamp | Last timestamp |
-| --- | ---: | --- | --- |
-| Training | 20,490 | 2006-12-16 18:00 | 2009-04-21 10:00 |
-| Validation | 6,830 | 2009-04-21 11:00 | 2010-02-05 03:00 |
-| Test | 6,831 | 2010-02-05 04:00 | 2010-11-26 20:00 |
-
-![Power timeline and split boundaries](_plot_result/power_timeline.png)
-
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)

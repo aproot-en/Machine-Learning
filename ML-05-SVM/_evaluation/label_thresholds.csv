@@ -1,0 +1,9 @@
+experiment,boundary,power_kw
+binary_median,1,0.8234833333333333
+three_quantiles,1,0.39164444444444435
+three_quantiles,2,1.4054222222222208
+four_quantiles,1,0.32060833333333333
+four_quantiles,2,0.8234833333333333
+four_quantiles,3,1.6493166666666665
+three_fixed,1,1.0
+three_fixed,2,2.0

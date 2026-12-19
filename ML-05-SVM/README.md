@@ -58,24 +58,6 @@ All scores below use the same 6,831-hour test period. Precision and recall are m
 
 Each SVM model beats its own majority-class baseline. These experiments define different classification tasks, so their scores do not establish a universally best number of classes.
 
-| Comparison with KNN (test) | KNN accuracy | SVM accuracy | KNN F1 (macro) | SVM F1 (macro) |
-| --- | ---: | ---: | ---: | ---: |
-| 2 classes, median | 0.9088 | 0.9154 | 0.9083 | 0.9150 |
-| 3 classes, quantiles | 0.7154 | 0.7626 | 0.7210 | 0.7685 |
-| 4 classes, quantiles | 0.6403 | 0.7003 | 0.6370 | 0.6842 |
-| 3 classes, fixed cuts | 0.8517 | 0.8675 | 0.7927 | 0.8162 |
-
-KNN values come from ML-04-KNN, which uses the same splits and labels. Differences come from one run each, without repeated seeds or confidence intervals.
-
-| Class: three-quantile SVM | Precision | Recall | F1 | Test support |
-| --- | ---: | ---: | ---: | ---: |
-| Low | 0.6680 | 0.8360 | 0.7426 | 1,933 |
-| Medium | 0.7680 | 0.6260 | 0.6897 | 2,834 |
-| High | 0.8654 | 0.8813 | 0.8733 | 2,064 |
-
-The three-quantile model reaches 76.26% accuracy with C=10, gamma=0.1. Medium is its hardest class (F1 = 0.6897) and High its easiest (F1 = 0.8733); 777 actual Medium hours are classified as Low and 283 as High. Only 26 test hours are confused directly between Low and High.
-
-
 ### Fine-Tuning SVM Parameters
 
 SVM finds a decision boundary with the widest possible margin between classes. The RBF kernel lets that boundary curve in the original feature space. `C` controls how strongly training errors are penalized: small C gives a softer, smoother boundary; large C fits the training data more closely. `gamma` controls the kernel width: small gamma gives broad, smooth influence; large gamma gives very local influence and can overfit. Features are standardized first because the RBF kernel depends on distances.

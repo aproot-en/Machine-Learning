@@ -7,7 +7,6 @@ Household Power Classification is a Python project that uses K-Nearest Neighbors
 | Setting | Value |
 | --- | --- |
 | Dataset download | [Household Electric Power Consumption on Kaggle](https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set) |
-| Original source | [Individual Household Electric Power Consumption, UCI](https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption) |
 | Raw data | 2,075,259 rows, one house in France, measured every minute (Dec 2006 - Nov 2010) |
 | Input | `_data/household_power_consumption.txt`, semicolon-separated, DD/MM/YYYY dates |
 | Missing values | 25,979 rows (about 1.25%) have missing numeric measurements; `?` and blanks are read as missing |
@@ -24,22 +23,6 @@ Household Power Classification is a Python project that uses K-Nearest Neighbors
 | Metrics | Accuracy, macro precision, macro recall, macro F1, weighted F1, per-class metrics and confusion matrices |
 
 The dataset has no behavior labels. This project creates usage-level labels to study patterns within one household. It classifies an observed hour rather than forecasting a future hour. The labels do not identify residents or prove which appliances are running.
-
-### Input Columns
-
-| Column | Description and unit | Use |
-| --- | --- | --- |
-| Date | Calendar date, DD/MM/YYYY | Timestamp and weekday |
-| Time | Clock time, HH:MM:SS | Timestamp and hour |
-| Global_active_power | Mean active power, kW | Label creation only |
-| Global_reactive_power | Mean reactive power; UCI reports kW | Model input |
-| Voltage | Mean voltage, V | Model input |
-| Global_intensity | Mean current, A | Excluded from inputs |
-| Sub_metering_1 | Kitchen active energy, Wh per minute | Model input |
-| Sub_metering_2 | Laundry-room active energy, Wh per minute | Model input |
-| Sub_metering_3 | Water-heater and air-conditioner active energy, Wh per minute | Model input |
-
-The program averages numeric measurements within each hour. Sub-meter features therefore represent average Wh per observed minute, not total hourly energy. Active power remains an hourly mean in kW. Cyclic time features keep neighboring times, such as 23:00 and 00:00, close together.
 
 ### Label Definitions
 

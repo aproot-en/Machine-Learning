@@ -7,7 +7,6 @@ Household Power Classification is a Python project that uses K-Nearest Neighbors
 | Setting | Value |
 | --- | --- |
 | Dataset download | [Household Electric Power Consumption on Kaggle](https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set) |
-| Original source | [Individual Household Electric Power Consumption, UCI](https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption) |
 | Raw data | 2,075,259 rows, one house in France, measured every minute (Dec 2006 - Nov 2010) |
 | Input | `_data/household_power_consumption.txt`, semicolon-separated, DD/MM/YYYY dates |
 | Missing values | 25,979 rows (about 1.25%) have missing numeric measurements; `?` and blanks are read as missing |

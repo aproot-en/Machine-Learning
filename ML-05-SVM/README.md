@@ -75,16 +75,6 @@ KNN values come from ML-04-KNN, which uses the same splits and labels. Differenc
 
 The three-quantile model reaches 76.26% accuracy with C=10, gamma=0.1. Medium is its hardest class (F1 = 0.6897) and High its easiest (F1 = 0.8733); 777 actual Medium hours are classified as Low and 283 as High. Only 26 test hours are confused directly between Low and High.
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="_plot_result/confusion_matrices.png" alt="Test confusion matrices"></td>
-    <td align="center" width="50%"><img src="_plot_result/class_distribution.png" alt="Class distributions"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Test confusion matrices (%)</b><br/>Each actual-class row is normalized to 100%.</td>
-    <td align="center"><b>Class distributions (%)</b><br/>Each split totals 100%. Training quantiles give approximately balanced training classes.</td>
-  </tr>
-</table>
 
 ### Fine-Tuning SVM Parameters
 
@@ -126,17 +116,6 @@ With more training hours, validation macro F1 rises in every experiment. At full
 
 **Learning curve (training size).** SVM has no epochs, so the learning curve shows macro F1 as the number of training hours grows, using the selected C and gamma.
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="_plot_result/parameter_comparison.png" alt="Validation macro F1 per candidate"></td>
-    <td align="center" width="50%"><img src="_plot_result/experiment_comparison.png" alt="Test macro F1 and baseline"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Parameter selection</b><br/>Validation macro F1 for every candidate.</td>
-    <td align="center"><b>SVM and baseline</b><br/>SVM improves test macro F1 over its majority baseline in every experiment.</td>
-  </tr>
-</table>
-
 ## Workflow
 
 The workflow is also available as a [PNG image](_plot_result/workflow.png).
@@ -148,26 +127,6 @@ The workflow is also available as a [PNG image](_plot_result/workflow.png).
 | Test | 6,831 | 2010-02-05 04:00 | 2010-11-26 20:00 |
 
 ![Power timeline and split boundaries](_plot_result/power_timeline.png)
-
-## Output Files
-
-| Location | Contents |
-| --- | --- |
-| `_result/hourly_data.csv` | Retained hourly measurements, features and split names |
-| `_result/test_predictions.csv` | Timestamp, active power and actual/predicted classes for all experiments |
-| `_evaluation/experiment_summary.csv` | Selected parameters, validation, test and baseline scores |
-| `_evaluation/parameter_comparison.csv` | Validation scores for all 36 C and gamma candidates |
-| `_evaluation/learning_curve.csv` | Training and validation macro F1 / accuracy for each training-set size |
-| `_evaluation/label_thresholds.csv` | Full-precision boundaries in kW |
-| `_evaluation/class_distribution.csv` | Class counts by experiment and split |
-| `_evaluation/*_report.csv` | Per-class precision, recall, F1 and support; aggregate metrics |
-| `_evaluation/*_confusion_matrix.csv` | Raw counts: actual classes in rows, predicted classes in columns |
-| `_evaluation/data_quality.csv` | Raw rows, invalid/duplicate timestamps and hourly retention counts |
-| `_evaluation/missing_values.csv` | Missing minute measurements by numeric column |
-| `_evaluation/data_splits.csv` | Split sizes and timestamp ranges |
-| `_plot_result/*.png` | Eight figures: workflow, timeline, parameter comparison, C-gamma heatmap, learning curve, experiment comparison, class distributions and confusion matrices |
-
-Accuracy measures the proportion of correct predictions. Precision measures how often a predicted class is correct; recall measures how many actual members are found. F1 combines precision and recall. Macro F1 weights classes equally; weighted F1 weights them by support.
 
 ## Tech Stack
 

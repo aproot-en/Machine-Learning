@@ -121,19 +121,6 @@ Every epoch records training and holdout cross-entropy loss and accuracy for eve
 
 ![Selected learning rate](_plot_result/learning_curves_selected.png)
 
-**Selected learning rate.** Training vs holdout loss and accuracy; the dashed vertical line marks the restored epoch.
-
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="_plot_result/parameter_comparison.png" alt="Validation macro F1 per candidate"></td>
-    <td align="center" width="50%"><img src="_plot_result/experiment_comparison.png" alt="Test macro F1 and baseline"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Parameter selection</b><br/>Validation macro F1 for every candidate.</td>
-    <td align="center"><b>CNN and baseline</b><br/>CNN improves test macro F1 over its majority baseline in every experiment.</td>
-  </tr>
-</table>
-
 
 ## Tech Stack
 

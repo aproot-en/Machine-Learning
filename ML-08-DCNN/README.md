@@ -62,21 +62,26 @@ All test scores use the same 1,200 test images (600 Cat, 600 Dog). Precision and
 | Cat | 0.8213 | 0.7200 | 0.7673 | 600 |
 | Dog | 0.7507 | 0.8433 | 0.7943 | 600 |
 
-<p align="center">
-  <img src="_plot_result/confusion_matrix.png" alt="Test confusion matrix" width="45%">
-  <br>
-  <b>Test Confusion Matrix (image counts)</b>
-</p>
-
-The model labels 168 cats as dogs but only 94 dogs as cats. It leans toward the Dog class: Dog recall is 0.84 while Cat recall is 0.72.
-
-<p align="center">
-  <img src="_plot_result/prediction_sample.png" alt="Sample predictions" width="55%">
-  <br>
-  <b>Sample predictions on random test images</b>
-  <br>
-  Green = correct, red = wrong. <code>test_vgg.py</code> draws new images on every run.
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="_plot_result/confusion_matrix.png" alt="Test confusion matrix" width="100%">
+    </td>
+    <td align="center" width="50%">
+      <img src="_plot_result/prediction_sample.png" alt="Sample predictions" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Test Confusion Matrix (image counts)</b><br>
+      The model misclassifies 168 cats as dogs and 94 dogs as cats. Dog recall is 0.84, while Cat recall is 0.72.
+    </td>
+    <td align="center">
+      <b>Sample Predictions on Random Test Images</b><br>
+      Green = correct, red = wrong. <code>test_vgg.py</code> draws new images on every run.
+    </td>
+  </tr>
+</table>
 
 ### Fine-Tuning VGG Parameters
 

@@ -78,18 +78,6 @@ The table reports validation macro F1 for all 9 candidates; bold marks the selec
 
 Across candidates, validation macro F1 varies by 2.9, 7.3, 9.0, 14.6 percentage points (binary median, three quantiles, four quantiles, three fixed). Some selected values lie at the edge of the tested range: C = 10 (binary_median); C = 10 (three_quantiles); C = 10 (four_quantiles); C = 10 (three_fixed). A wider search could find a better value, so these are not proven optimal.
 
-## Workflow
-
-The workflow is also available as a [PNG image](_plot_result/workflow.png).
-
-| Split | Hours | First timestamp | Last timestamp |
-| --- | ---: | --- | --- |
-| Training | 20,490 | 2006-12-16 18:00 | 2009-04-21 10:00 |
-| Validation | 6,830 | 2009-04-21 11:00 | 2010-02-05 03:00 |
-| Test | 6,831 | 2010-02-05 04:00 | 2010-11-26 20:00 |
-
-![Power timeline and split boundaries](_plot_result/power_timeline.png)
-
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)

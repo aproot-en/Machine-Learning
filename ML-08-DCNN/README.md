@@ -183,8 +183,6 @@ python main_vgg.py --use-cache  # reuse the split arrays in _output/
 python _code/test_vgg.py        # predict 4 new random test images with the saved model
 ```
 
-The entry point loads and splits the data, trains all 6 candidates, tests the selected model once, saves the model as `_output/vgg_model.keras`, writes metrics to `_evaluation/`, figures to `_plot_result/` and per-image test predictions to `_results/`. Output directories are created automatically; reruns overwrite generated files. Graphs are saved without opening interactive windows. To redraw the figures from the saved results without training again, run `python _code/plot_results.py`. TensorFlow 2.11+ does not use the GPU on native Windows, so training runs on the CPU; the recorded full run took about 72 minutes, mostly for the three VGG16 candidates.
-
 ## Summary
 
 The VGG_SMALL network trained from scratch with an initial learning rate of 0.0005 classifies cat and dog photos with 78.17% test accuracy and a macro F1 of 78.08%, well above the 50% majority baseline. Dog reaches the higher F1 (79.43%) and Cat the lower (76.73%), because the model mislabels cats as dogs more often than the reverse. On this small, low-resolution subset the full 13-layer VGG16 did not beat the lighter 10-layer network, while taking about five times longer to train. The search is limited: each candidate ran once with one seed, two runs were cut short by early stopping or the epoch limit, and only 6,000 of the 24,998 images were used at 50 x 50 pixels. More images, larger inputs, longer patience, repeated seeds or a pretrained backbone (transfer learning) would be the next steps to improve and confirm these results.

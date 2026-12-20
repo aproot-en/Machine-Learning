@@ -1,6 +1,6 @@
 # ML-06-NN
 
-Household Power Classification is a Python project that uses a fully connected Neural Network (multilayer perceptron, MLP) to classify hourly electricity usage. It repeats the ML-04-KNN experiments with the same dataset, preprocessing, chronological split and four label schemes, and changes only the algorithm and its fine-tuned parameters. The project includes data loading, visualization, preprocessing, model training, parameter tuning, learning curves and testing. Results are saved as `.csv` files and displayed using graphs.
+Household Power Classification is a Python project that uses a fully connected Neural Network (Multilayer Perceptron, MLP) to classify hourly electricity usage. The project evaluates four labeling schemes using consistent data preprocessing and chronological data splitting. It includes data loading, visualization, preprocessing, model training, hyperparameter tuning, learning curve analysis, and performance evaluation. Experimental results are saved as .csv files and presented through graphs.
 
 ### Dataset and Experiment Setup
 
@@ -23,8 +23,6 @@ Household Power Classification is a Python project that uses a fully connected N
 | Early stopping | Last 10% of the training period is a holdout; stop after 10 epochs without lower holdout loss and restore the best epoch |
 | Metrics | Accuracy, macro precision, macro recall, macro F1, weighted F1, per-class metrics and confusion matrices |
 
-The dataset has no behavior labels. This project creates usage-level labels to study patterns within one household. It classifies an observed hour rather than forecasting a future hour. The labels do not identify residents or prove which appliances are running.
-
 ## Project Structure
 
 ```text
@@ -45,8 +43,6 @@ ML-06-NN/
 |-- .gitignore                ## Ignore raw data and local environment files
 `-- README.md
 ```
-
-Run `NN_main.py` to execute the complete workflow. Files inside `_code` provide functions called by the main program. English Python comments begin with `##`. The experiment does not save trained model files.
 
 ### Classification Performance
 
@@ -84,11 +80,11 @@ The network passes the standardized features through two hidden layers with ReLU
 
 | Parameter | Values tested or used | Role |
 | --- | --- | --- |
-| `learning_rate_init` | 0.0001, 0.0005, 0.001, 0.005, 0.01 | Adam step size, tuned per experiment |
-| `hidden_layer_sizes` | (64, 32), fixed | Two hidden layers |
-| `activation` | `relu`, fixed | Hidden-layer activation |
-| `alpha` | 0.0001, fixed | L2 weight penalty |
-| `batch_size` | 256, fixed | Rows per weight update |
+| Learning rate | 0.0001, 0.0005, 0.001, 0.005, 0.01 | Adam step size, tuned per experiment |
+| Hidden layer sizes | (64, 32), fixed | Two hidden layers |
+| Activation | `relu`, fixed | Hidden-layer activation |
+| Alpha | 0.0001, fixed | L2 weight penalty |
+| Batch size | 256, fixed | Rows per weight update |
 | Epochs | Up to 100, patience 10 | Early stopping on holdout loss; best epoch restored |
 | Selection metric | Validation macro F1 | Weights classes equally; ties keep the smaller learning rate |
 
@@ -116,7 +112,7 @@ The epoch limit is 100. With lr=0.0001, training reaches the limit in all four e
 
 ### Learning Curves
 
-Every epoch records training and holdout cross-entropy loss and accuracy for every learning rate. The holdout is the last 10% of the training period, so the validation period remains reserved for choosing the learning rate and the test period is used once. When training loss keeps falling while holdout loss rises, the model starts to overfit; early stopping restores the epoch with the lowest holdout loss. Training and holdout metrics are measured after each epoch; the logged loss is cross-entropy without the L2 penalty. All values are in [training_history.csv](_evaluation/training_history.csv).
+Every epoch records training and holdout cross-entropy loss and accuracy for every learning rate. The holdout is the last 10% of the training period, so the validation period remains reserved for choosing the learning rate and the test period is used once. When training loss keeps falling while holdout loss rises, the model starts to overfit; early stopping restores the epoch with the lowest holdout loss. Training and holdout metrics are measured after each epoch; the logged loss is cross-entropy without the L2 penalty. 
 
 ![Loss for every learning rate](_plot_result/learning_curves_loss.png)
 
@@ -136,8 +132,6 @@ Every epoch records training and holdout cross-entropy loss and accuracy for eve
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
 ## Installation on Windows
-
-Run these PowerShell commands from `D:\Code_ML\ML-06-NN`. The recorded experiment used Python 3.10.20 and the package versions in `requirements.txt`.
 
 ### 1. Set Up
 
@@ -160,8 +154,6 @@ Download [Household Electric Power Consumption from Kaggle](https://www.kaggle.c
 ```text
 _data/household_power_consumption.txt
 ```
-
-The program reads this TXT directly and does not download it automatically. The file (about 126.8 MiB) is excluded by `.gitignore` because GitHub blocks regular Git files larger than 100 MiB. Dataset attribution is in [_data/README.md](_data/README.md).
 
 ### 4. Run
 
@@ -187,12 +179,6 @@ NN classifies observed hourly usage into three quantile-based levels with 75.66%
 [1] UCI Machine Learning. [Household Electric Power Consumption](https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set). Kaggle dataset download page used for this project.
 
 [2] Hebrail, G. and Berard, A. (2006). [Individual Household Electric Power Consumption](https://doi.org/10.24432/C58K54). UCI Machine Learning Repository. Dataset license: CC BY 4.0.
-
-[3] Kingma, D. P. and Ba, J. (2015). Adam: A method for stochastic optimization. *ICLR*.
-
-[4] scikit-learn developers. [MLPClassifier documentation](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html).
-
-[5] [Experiment summary](_evaluation/experiment_summary.csv), [parameter comparison](_evaluation/parameter_comparison.csv) and [three-quantile classification report](_evaluation/three_quantiles_report.csv). Local results generated by `NN_main.py`.
 
 ---
 

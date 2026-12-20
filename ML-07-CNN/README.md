@@ -58,16 +58,14 @@ All scores below use the same 6,831-hour test period. Precision and recall are m
 | 4 classes, quantiles | lr=0.005 | 0.7172 | 0.6931 | 0.6951 | 0.6939 | 0.1900 | 0.0798 |
 | 3 classes, fixed cuts | lr=0.005 | 0.8656 | 0.8197 | 0.8215 | 0.8185 | 0.5785 | 0.2443 |
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="_plot_result/confusion_matrices.png" alt="Test confusion matrices"></td>
-    <td align="center" width="50%"><img src="_plot_result/class_distribution.png" alt="Class distributions"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Test confusion matrices (%)</b><br/>Each actual-class row is normalized to 100%.</td>
-    <td align="center"><b>Class distributions (%)</b><br/>Each split totals 100%. Training quantiles give approximately balanced training classes.</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="_plot_result/confusion_matrices.png"
+       alt="Test confusion matrices" width="100%">
+  <br>
+  <b>Test Confusion Matrices (%)</b>
+  <br>
+  Each actual-class row is normalized to 100%.
+</p>
 
 ### Fine-Tuning CNN Parameters
 

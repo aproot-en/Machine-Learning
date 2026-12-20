@@ -1,0 +1,37 @@
+{
+  "selected": {
+    "architecture": "VGG_SMALL",
+    "learning_rate": 0.0005
+  },
+  "test": {
+    "accuracy": 0.7816666666666666,
+    "precision": 0.7860173077140054,
+    "recall": 0.7816666666666667,
+    "f1_macro": 0.7808332241217295
+  },
+  "baseline_accuracy": 0.5,
+  "per_class": {
+    "Cat": {
+      "precision": 0.8212927756653993,
+      "recall": 0.72,
+      "f1": 0.7673179396092362,
+      "support": 600
+    },
+    "Dog": {
+      "precision": 0.7507418397626113,
+      "recall": 0.8433333333333334,
+      "f1": 0.7943485086342229,
+      "support": 600
+    }
+  },
+  "confusion_matrix": [
+    [
+      432,
+      168
+    ],
+    [
+      94,
+      506
+    ]
+  ]
+}

@@ -1,6 +1,6 @@
 # ML-07-CNN: Household Power Classification
 
-Household Power Classification is a Python project that uses a one-dimensional Convolutional Neural Network (1D CNN) to classify hourly electricity usage. It repeats the ML-04-KNN experiments with the same dataset, preprocessing, chronological split and four label schemes, and changes only the algorithm and its fine-tuned parameters. The project includes data loading, visualization, preprocessing, model training, parameter tuning, learning curves and testing. Results are saved as `.csv` files and displayed using graphs.
+Household Power Classification is a Python project that uses a one-dimensional Convolutional Neural Network (1D CNN) to classify hourly electricity usage. The project evaluates four labeling schemes using consistent data preprocessing and chronological data splitting. It includes data loading, visualization, preprocessing, model training, hyperparameter tuning, learning curve analysis, and performance evaluation. Experimental results are saved as .csv files and presented through graphs.
 
 ### Dataset and Experiment Setup
 
@@ -184,11 +184,7 @@ The entry point prepares data, runs all four experiments and writes all results.
 
 ## Summary
 
-CNN classifies observed hourly usage into three quantile-based levels with 77.68% accuracy and macro F1 = 0.7815 (+6.05 percentage points of macro F1 compared with KNN's 0.7210). High has the strongest F1 (0.8686), while Medium is hardest (0.7130). Every selected CNN model improves over its own majority baseline.
-
-The fixed-cut task reaches 86.56% accuracy, but Low dominates its test hours, so macro F1 = 0.8185 gives useful additional context. Different label tasks should not be ranked by accuracy alone.
-
-The chronological split tests classification in a later period of the same household, not future-hour forecasting or generalization to other homes. Each configuration was run once with a fixed seed; repeated runs, more households and several time-based validation windows would support stronger conclusions. If active power is already available, applying the label rule directly gives the category; the model here demonstrates learning that category from related measurements.
+CNN classifies observed hourly usage into three quantile-based levels with 77.68% accuracy and a macro F1 of 0.7815. High achieves the strongest F1 (0.8686), while Medium remains the most challenging (0.7130). All selected CNN models outperform their respective majority baselines. The fixed-cut task achieves 86.56% accuracy and a macro F1 of 0.8185; however, the dominance of the Low class highlights why different labeling tasks should not be compared by accuracy alone. The chronological split evaluates classification in a later period of the same household rather than future-hour forecasting or generalization to other households. Each configuration was evaluated once using a fixed seed; repeated runs, additional households, and multiple time-based validation windows would strengthen the conclusions. If active power is already available, the labeling rule can directly determine the category; the CNN instead demonstrates learning these categories from related measurements.
 
 ## References
 

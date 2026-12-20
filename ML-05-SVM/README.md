@@ -1,6 +1,6 @@
 # ML-05-SVM
 
-Household Power Classification is a Python project that uses Support Vector Machine (SVM) to classify hourly electricity usage. It repeats the ML-04-KNN experiments with the same dataset, preprocessing, chronological split and four label schemes, and changes only the algorithm and its fine-tuned parameters. The project includes data loading, visualization, preprocessing, model training, parameter tuning, learning curves and testing. Results are saved as .csv files and displayed using graphs.
+Household Power Classification is a Python project that uses a Support Vector Machine (SVM) to classify hourly electricity usage. The project evaluates four labeling schemes using consistent data preprocessing and chronological data splitting. It includes data loading, visualization, preprocessing, model training, hyperparameter tuning, learning curve analysis, and performance evaluation. Experimental results are saved as .csv files and presented through graphs.
 
 ### Dataset and Experiment Setup
 

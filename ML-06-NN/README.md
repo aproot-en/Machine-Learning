@@ -70,16 +70,14 @@ Each NN model beats its own majority-class baseline. These experiments define di
 
 The three-quantile model reaches 75.66% accuracy with lr=0.005. Medium is its hardest class (F1 = 0.6876) and High its easiest (F1 = 0.8707); 697 actual Medium hours are classified as Low and 340 as High. Only 30 test hours are confused directly between Low and High.
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="_plot_result/confusion_matrices.png" alt="Test confusion matrices"></td>
-    <td align="center" width="50%"><img src="_plot_result/class_distribution.png" alt="Class distributions"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Test confusion matrices (%)</b><br/>Each actual-class row is normalized to 100%.</td>
-    <td align="center"><b>Class distributions (%)</b><br/>Each split totals 100%. Training quantiles give approximately balanced training classes.</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="_plot_result/confusion_matrices.png"
+       alt="Test confusion matrices" width="80%">
+  <br>
+  <b>Test Confusion Matrices (%)</b>
+  <br>
+  Each actual-class row is normalized to 100%.
+</p>
 
 ### Fine-Tuning NN Parameters
 

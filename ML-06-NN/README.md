@@ -12,7 +12,6 @@ Household Power Classification is a Python project that uses a fully connected N
 | Input | `_data/household_power_consumption.txt`, semicolon-separated, DD/MM/YYYY dates |
 | Missing values | 25,979 rows (about 1.25%) have missing numeric measurements; `?` and blanks are read as missing |
 | Preprocessing | Hourly means; keep hours with at least 45 valid active-power minutes; 34,151 retained hours and 438 excluded hours |
-| Model input | the same 9 hourly features used by KNN |
 | Excluded inputs | Global_active_power creates labels only; Global_intensity is excluded because it closely tracks active power |
 | Labels | Binary median, three quantile groups, four quantile groups, and three fixed-threshold groups |
 | Train / Validation / Test | Chronological 60 / 20 / 20; 20,490 / 6,830 / 6,831 hours; no shuffling between splits |

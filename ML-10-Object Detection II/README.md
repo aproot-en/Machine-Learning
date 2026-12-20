@@ -57,52 +57,6 @@ ML-10-Object-Detection-II/
 `-- README.md
 ```
 
-### Detection Performance
-
-All scores below use the 20,000-image test set (367,727 boxes). Tables use scores from 0 to 1.
-
-| Split | Precision | Recall | mAP50 | mAP50-95 |
-| --- | ---: | ---: | ---: | ---: |
-| Validation (epoch 10) | 0.5942 | 0.3224 | 0.3319 | 0.1758 |
-| Test | 0.5738 | 0.3227 | 0.3286 | 0.1730 |
-
-Validation and test scores are within 0.5 percentage points of each other, so the model does not depend on the validation set used for model selection.
-
-| Class | Precision | Recall | AP50 | AP50-95 | Test boxes |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| car | 0.6312 | 0.6316 | **0.6414** | **0.3789** | 205,149 |
-| truck | 0.5770 | 0.4234 | 0.4555 | 0.3165 | 8,704 |
-| traffic sign | 0.5776 | 0.3963 | 0.4124 | 0.1919 | 69,006 |
-| bus | 0.5064 | 0.3827 | 0.3951 | 0.2938 | 3,217 |
-| person | 0.5626 | 0.3523 | 0.3804 | 0.1649 | 24,650 |
-| traffic light | 0.4990 | 0.4201 | 0.3745 | 0.1202 | 52,840 |
-| rider | 0.4573 | 0.2233 | 0.2254 | 0.0994 | 1,294 |
-| motor | 0.5601 | 0.1807 | 0.2121 | 0.0877 | 841 |
-| bike | 0.3665 | 0.2167 | 0.1894 | 0.0764 | 1,998 |
-| train | - | 0.0000 | 0.0000 | 0.0000 | 28 |
-
-Car is the strongest class (AP50 = 0.64), helped by its large share of training boxes and its size in the image. Large vehicles (truck, bus) keep a relatively high AP50-95, which means their boxes are also well placed. Traffic lights reach a similar AP50 to person but a much lower AP50-95 (0.12), because they are small and a few pixels of error change the IoU a lot. Rider, motor and bike are both rare and small, and stay near 0.2 AP50. The model never detects a train: with 136 training boxes it does not learn this class. (Ultralytics reports precision = 1.0 for train only because there are no train predictions, so it is shown as `-`.)
-
-Recall (0.32) is much lower than precision (0.57): most errors are missed objects, not false alarms. The model processes one test image in about 3.7 ms on the RTX 4050 (0.2 ms preprocessing, 2.4 ms inference, 1.0 ms NMS).
-
-<p align="center">
-  <img src="runs/evaluation/confusion_matrix_normalized.png"
-       alt="Normalized test confusion matrix" width="80%">
-  <br>
-  <b>Test Confusion Matrix (normalized by true class)</b>
-  <br>
-  Columns are true classes; the bottom row shows objects the model missed.
-</p>
-
-The largest error is missing objects altogether (bottom row): 75% of bikes, 66% of people and 65% of riders and motorcycles are not detected. Confusions between classes follow similar shapes: riders are labeled as person (13%), trucks as car (23%) and buses as car (14%) or truck (12%). In the background column, 58% of false detections are cars, followed by traffic lights (17%) and traffic signs (16%).
-
-<p align="center">
-  <img src="runs/evaluation/BoxPR_curve.png"
-       alt="Test precision-recall curve" width="80%">
-  <br>
-  <b>Test Precision-Recall Curve</b>
-</p>
-
 ### Training Curves
 
 The network is trained for 10 epochs; one epoch takes about 17-21 minutes on the laptop GPU (the first epoch about 37 minutes), and the full run took about 3.3 hours. Box, classification and DFL losses fall for both training and validation every epoch, and validation mAP50 rises from 0.207 to 0.332.

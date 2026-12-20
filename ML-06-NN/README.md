@@ -129,20 +129,6 @@ Every epoch records training and holdout cross-entropy loss and accuracy for eve
 
 ![Selected learning rate](_plot_result/learning_curves_selected.png)
 
-**Selected learning rate.** Training vs holdout loss and accuracy; the dashed vertical line marks the restored epoch.
-
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="_plot_result/parameter_comparison.png" alt="Validation macro F1 per candidate"></td>
-    <td align="center" width="50%"><img src="_plot_result/experiment_comparison.png" alt="Test macro F1 and baseline"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Parameter selection</b><br/>Validation macro F1 for every candidate.</td>
-    <td align="center"><b>NN and baseline</b><br/>NN improves test macro F1 over its majority baseline in every experiment.</td>
-  </tr>
-</table>
-
-## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -194,11 +180,8 @@ The entry point prepares data, runs all four experiments and writes all results.
 
 ## Summary
 
-NN classifies observed hourly usage into three quantile-based levels with 75.66% accuracy and macro F1 = 0.7615 (+4.05 percentage points of macro F1 compared with KNN's 0.7210). High has the strongest F1 (0.8707), while Medium is hardest (0.6876). Every selected NN model improves over its own majority baseline.
+NN classifies observed hourly usage into three quantile-based levels with 75.66% accuracy and a macro F1 of 0.7615. High achieves the strongest F1 (0.8707), while Medium remains the most challenging (0.6876). All selected NN models outperform their respective majority baselines. The fixed-cut task achieves 86.27% accuracy and a macro F1 of 0.8132; however, the dominance of the Low class highlights why different labeling tasks should not be compared by accuracy alone. The chronological split evaluates classification in a later period of the same household rather than future-hour forecasting or generalization to other households. Each configuration was evaluated once using a fixed seed; repeated runs, additional households, and multiple time-based validation windows would strengthen the conclusions. If active power is already available, the labeling rule can directly determine the category; the NN instead demonstrates learning these categories from related measurements.
 
-The fixed-cut task reaches 86.27% accuracy, but Low dominates its test hours, so macro F1 = 0.8132 gives useful additional context. Different label tasks should not be ranked by accuracy alone.
-
-The chronological split tests classification in a later period of the same household, not future-hour forecasting or generalization to other homes. Each configuration was run once with a fixed seed; repeated runs, more households and several time-based validation windows would support stronger conclusions. If active power is already available, applying the label rule directly gives the category; the model here demonstrates learning that category from related measurements.
 
 ## References
 

@@ -1,4 +1,4 @@
-# ML-07-CNN: Household Power Classification
+# ML-07-CNN
 
 Household Power Classification is a Python project that uses a one-dimensional Convolutional Neural Network (1D CNN) to classify hourly electricity usage. The project evaluates four labeling schemes using consistent data preprocessing and chronological data splitting. It includes data loading, visualization, preprocessing, model training, hyperparameter tuning, learning curve analysis, and performance evaluation. Experimental results are saved as .csv files and presented through graphs.
 
